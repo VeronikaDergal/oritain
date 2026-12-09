@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Veronika's application · Inbox</title>
+  <meta name="description" content="Veronika Dergal's application for the Associate Product Manager, Product Operations role at Oritain, as a small inbox.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Veronika's application · Inbox">
+  <meta property="og:description" content="Three emails: a short hello, and my answers to your two application questions.">
+  <meta property="og:url" content="https://veronikadergal.github.io/oritain/">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=29">
+  <script src="analytics.js?v=5" defer></script>
+  <script src="inbox.js?v=20" defer></script>
+</head>
+<body>
+  <a class="skip" href="#e1">Skip to the first email</a>
+
+  <header class="top">
+    <a class="brand" href="#inbox"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#082640"/><path d="M9 13h22v15H9z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><path d="M9 14l11 8 11-8" fill="none" stroke="#0099c2" stroke-width="2.4" stroke-linejoin="round"/></svg><span><strong>Product inbox</strong><small>Associate Product Manager, Product Operations</small></span></a>
+    <form class="search" role="search" hidden>
+      <label class="sr" for="q">Search this inbox</label>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="q" type="search" placeholder="Search this inbox" autocomplete="off">
+    </form>
+  </header>
+
+  <div class="app">
+    <aside class="side">
+      <a class="compose" href="mailto:dergalv@gmail.com?subject=Oritain%20Associate%20Product%20Manager%20role"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Reply to Veronika</a>
+      <nav aria-label="Folders">
+        <a class="folder" href="#inbox" data-folder="inbox"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 13h4.5l1.5 2.5h4l1.5-2.5H20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>Inbox</span><b data-count>3</b></a>
+        <a class="folder" href="#priority" data-folder="priority"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4h11l-2 4 2 4H6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>Priority</span><b>2</b></a>
+        <a class="folder" href="#route" data-folder="route"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h12M12 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Route application</span></a>
+      </nav>
+    </aside>
+
+    <main class="main" id="main">
+      <section class="listview" aria-labelledby="list-title">
+        <div class="toolbar">
+          <h1 id="list-title" data-title>Inbox</h1>
+          <span class="range" data-range>1–3 of 3</span>
+        </div>
+        <ul class="rows">
+          <li class="row unread" data-email="e1">
+            <button type="button" class="star" aria-pressed="false" aria-label="Star: Why Oritain and why me" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></button>
+            <a class="row-link" href="#e1">
+              <span class="from">Veronika Dergal</span>
+              <span class="what"><span class="flag start">Start here</span> <span class="subject">Why Oritain and why me</span><span class="preview"><span class="dot"> · </span>A short video from me, plus my CV and portfolio.</span><span class="clip" aria-label="Has attachments"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7l-7.5 7.5a2 2 0 0 0 2.8 2.8L19 9.6a4 4 0 0 0-5.7-5.7L5.6 11.6a6 6 0 0 0 8.5 8.5L20 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>CV</span></span>
+            </a>
+          </li>
+          <li class="row unread priority" data-email="e2">
+            <button type="button" class="star" aria-pressed="false" aria-label="Star: My product experience" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></button>
+            <a class="row-link" href="#e2">
+              <span class="from">Veronika Dergal</span>
+              <span class="what"><span class="flag priority">Priority</span> <span class="subject">My product experience</span><span class="preview"><span class="dot"> · </span>A tool I built at Veredus, and a migration at Odevo.</span></span>
+            </a>
+          </li>
+          <li class="row unread priority" data-email="e3">
+            <button type="button" class="star" aria-pressed="false" aria-label="Star: Why product" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></button>
+            <a class="row-link" href="#e3">
+              <span class="from">Veronika Dergal</span>
+              <span class="what"><span class="flag priority">Priority</span> <span class="subject">Why product</span><span class="preview"><span class="dot"> · </span>Spotting the friction, building the fix, and learning something new every day.</span></span>
+            </a>
+          </li>
+        </ul>
+        <p class="empty" data-empty hidden>No emails match. <a href="#inbox" data-clear>Show all</a></p>
+      </section>
+
+      <div class="reader">
+        <div class="toolbar reader-bar"><a class="back" href="#inbox">Back to inbox</a></div>
+      <article class="email" id="e1" data-name="Why Oritain and why me">
+        <header class="email-head">
+          <span class="flag start">Start here</span>
+          <h2 tabindex="-1">Why Oritain and why me</h2>
+          <p class="meta"><img class="avatar" src="veronika.jpg" alt="" width="36" height="36"><span><strong>Veronika Dergal</strong> to the Oritain product team</span></p>
+        </header>
+        <div class="body">
+          <p>Hi,</p>
+          <p>Thank you for taking the time to look at my application.</p>
+          <p>I recorded a short video for you, where I briefly cover why Oritain and why me.</p>
+          <div class="vmsg">
+            <figure class="video">
+              <video controls preload="metadata" playsinline poster="poster.jpg" src="intro.mp4?v=3" aria-label="Video message from Veronika"></video>
+            </figure>
+            <div class="vmsg-side">
+              <p class="vmsg-title"><strong>Veronika Dergal</strong><small>Video message · 0:51</small></p>
+            </div>
+          </div>
+          <p>The two Priority emails answer your application questions: my product experience, and why I want to build a career in product management.</p>
+          <p>My CV is attached, and here's my <a href="https://veronikadergal.github.io/VD-Portfolio/" target="_blank" rel="noopener" data-attach="portfolio">portfolio</a> if you'd like more detail.</p>
+          <p>Looking forward to hearing from you,</p>
+          <p class="sign">Veronika</p>
+          <div class="attachments" aria-label="Attachments">
+            <p class="attach-count">One attachment</p>
+            <a class="attach" href="Veronika_Dergal_CV.pdf" target="_blank" rel="noopener" data-attach="cv">
+              <span class="attach-preview" aria-hidden="true"><span class="sheet"><i></i><i></i><i></i><i></i><i></i><i></i></span></span>
+              <span class="attach-name"><b class="pdf">PDF</b><span><strong>Veronika_Dergal_CV.pdf</strong><small>61 KB</small></span></span>
+            </a>
+          </div>
+        </div>
+        <footer class="email-foot"><button type="button" class="btn quiet fwd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l7 7-7 7M21 12H9a6 6 0 0 0-6 6v1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Forward</button><a class="btn quiet reply" href="mailto:dergalv@gmail.com?subject=Oritain%20Associate%20Product%20Manager%20role">Reply to Veronika</a><a class="btn next" href="#e2">Next: My product experience</a></footer>
+      </article>
+
+      <article class="email" id="e2" data-name="My product experience">
+        <header class="email-head">
+          <span class="flag priority">Priority</span>
+          <h2 tabindex="-1">My product experience</h2>
+          <p class="meta"><img class="avatar" src="veronika.jpg" alt="" width="36" height="36"><span><strong>Veronika Dergal</strong> to the Oritain product team</span></p>
+        </header>
+        <div class="body">
+          <p class="ask">Tell us about a time you worked on or close to a product. What was your part in it, and what did you learn?</p>
+          <h3>Example 1: a research tool I built at Veredus</h3>
+          <p><strong>Situation:</strong> In executive search, I ran projects to find senior academic leaders for UK universities. Some meant checking around 5,000 researchers' Google Scholar profiles one by one against detailed criteria: journal tier, recency, lead authorship and original research. That was about 400 hours of manual work per project.</p>
+          <p><strong>My part:</strong> I turned criteria that lived in people's heads into clear rules, mapping every edge case. Then I built the tool myself with Lovable and a publication data API, testing each batch against profiles I'd checked by hand. I shipped it just before a week's holiday, so the team had to run it without me. They did.</p>
+          <p><strong>What changed:</strong> The team now uploads a list, waits about 15 minutes and reviews the results. Research time dropped from about 400 hours to around 120 per project.</p>
+          <h3>Example 2: a data migration at Odevo</h3>
+          <p><strong>Situation:</strong> From July to November 2026, I owned day-to-day product delivery for Odevo's internal KYC/AML platform, used by six of the group's businesses. When we moved to a new screening vendor, about 9,000 historical screening reports sat in a shared folder, separate from the subjects they belonged to.</p>
+          <p><strong>My part:</strong> With an engineer, I designed a workflow that matches each report to its subject in the new platform, and sends the ones it can't match with confidence to a review screen for compliance officers. I ran demos of the review flow, then handed it over to business as usual.</p>
+          <p><strong>What changed:</strong> The full compliance history came through the migration, attached to the right subjects.</p>
+          <h3>What I learned</h3>
+          <p>At Veredus, the team had lived with the pain for months, in silence. Nobody asked for a tool, because nobody knew one was possible, and they used it from day one. So I treat real pain as the most important data point: it shows what to build, and which problem it has to solve. That's how you build a painkiller, not a vitamin.</p>
+          <p>And AI has given non-technical people like me a superpower: when I see the pain, I can often build the fix myself.</p>
+        </div>
+        <footer class="email-foot"><button type="button" class="btn quiet fwd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l7 7-7 7M21 12H9a6 6 0 0 0-6 6v1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Forward</button><a class="btn quiet reply" href="mailto:dergalv@gmail.com?subject=Oritain%20Associate%20Product%20Manager%20role">Reply to Veronika</a><a class="btn next" href="#e3">Next: Why product</a></footer>
+      </article>
+
+      <article class="email" id="e3" data-name="Why product">
+        <header class="email-head">
+          <span class="flag priority">Priority</span>
+          <h2 tabindex="-1">Why product</h2>
+          <p class="meta"><img class="avatar" src="veronika.jpg" alt="" width="36" height="36"><span><strong>Veronika Dergal</strong> to the Oritain product team</span></p>
+        </header>
+        <div class="body">
+          <p class="ask">What makes you want to build a career in product management, and how does this role fit into that?</p>
+          <h3>Why a career in product</h3>
+          <p>I spent about ten years in consulting and HR. Looking back, the thread was always the same: spot the friction in people's work, understand what they really need, and fix it. Product is where I get to do that and build the fix myself.</p>
+          <p>I love that every day I learn something new and build something that didn't exist the day before. Lots of stakeholders and moving parts, and that's what makes it fun. And with AI, a lot of the boring admin that fills people's day can finally go, so they can spend their time on work that matters.</p>
+          <h3>How this role fits</h3>
+          <p>This role is that same work, for the product team itself:</p>
+          <ul>
+            <li>I'd own the product inbox, so every request from across the business reaches the right squad and the person who asked stays in the loop.</li>
+            <li>I'd run the team's planning, product reviews and roadmap updates, and build AI tools that take the friction out of them, like I did at Veredus.</li>
+            <li>And leading small product initiatives of my own is how I'd move into a Product Manager role, learning from the team I'd be working with every day.</li>
+          </ul>
+        </div>
+        <footer class="email-foot"><button type="button" class="btn quiet fwd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l7 7-7 7M21 12H9a6 6 0 0 0-6 6v1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Forward</button><a class="btn next" href="#route">Route this application</a></footer>
+      </article>
+
+      <section class="email route" id="route" data-name="Route this application">
+        <header class="email-head">
+          <h2 tabindex="-1">Route this application</h2>
+        </header>
+        <div class="body">
+          <p class="thanks">Thank you, I really appreciate your time.</p>
+          <p>I hope this made the selection process a bit more fun. It definitely did for me.</p>
+          <p class="lead" data-lead>So, what's next for this application?</p>
+          <div class="choices" data-choices>
+            <button type="button" class="btn hire" data-hire hidden>Invite to interview</button>
+            <div class="arena" data-arena hidden><button type="button" class="btn quiet reject" data-reject>Reject</button></div>
+          </div>
+          <div class="yes" data-yes>
+            <p>I'd love to talk. Here's how to reach me:</p>
+            <p class="links">
+              <a class="btn" href="mailto:dergalv@gmail.com?subject=Oritain%20Associate%20Product%20Manager%20role" data-mail>Email me</a>
+              <a class="btn quiet" href="https://www.linkedin.com/in/veronika-dergal/" target="_blank" rel="noopener">Message me on LinkedIn</a>
+            </p>
+            <button type="button" class="back-link" data-undo-invite>Changed your mind? Go back</button>
+          </div>
+        </div>
+      </section>
+      </div>
+    </main>
+  </div>
+
+  <dialog class="forward" aria-labelledby="fwd-title">
+    <form method="dialog">
+      <h2 id="fwd-title">Share with a teammate</h2>
+      <p class="fwd-note">Copy this and paste it into a chat with anyone on your team you'd like to share it with.</p>
+      <div class="fwd-msg" data-share-msg>Hi, have a look at this application for the Associate Product Manager, Product Operations role. It's a short inbox, about four minutes: <a href="https://veronikadergal.github.io/oritain/?via=forward" target="_blank" rel="noopener">https://veronikadergal.github.io/oritain/?via=forward</a></div>
+      <div class="fwd-actions">
+        <button class="btn" type="button" data-copy-share>Copy message</button>
+        <button class="btn quiet" value="close">Close</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="welcome" aria-labelledby="welcome-title">
+    <form method="dialog">
+      <h2 id="welcome-title">Welcome to your inbox</h2>
+      <p>This inbox holds one application, from Veronika Dergal, for the Associate Product Manager, Product Operations role.</p>
+      <p class="welcome-me"><img src="veronika.jpg" alt="" width="28" height="28"><span>Hi, I'm Veronika. This role owns the product inbox, so here's one that won't add to your workload: three emails, already sorted.</span></p>
+      <p>About four minutes to read. The two marked Priority answer your application questions.</p>
+      <button class="btn" value="open" autofocus>Open my inbox</button>
+    </form>
+  </dialog>
+
+  <p id="live" class="sr" aria-live="polite"></p>
+</body>
+</html>
