@@ -163,8 +163,12 @@ svg { display: block; }
 .welcome::backdrop { background: rgba(8,38,64,.35); backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px); }
 .welcome form { display: grid; gap: 14px; padding: 30px 30px 28px; border-top: 6px solid var(--teal); border-radius: 20px; }
 .welcome h2 { font-size: 1.45rem; line-height: 1.25; }
-.welcome-me { display: flex; align-items: flex-start; gap: 10px; }
-.welcome-me img { flex: none; width: 28px; height: 28px; margin-top: 1px; border-radius: 50%; object-fit: cover; }
+/* Veronika's note in the welcome card, as a group-chat message: photo, then a bubble */
+.welcome-me { display: flex; align-items: flex-end; gap: 10px; margin: 18px 0; }
+.welcome-me img { flex: none; width: 36px; height: 36px; border-radius: 50%; object-fit: cover; }
+.chat { position: relative; display: block; padding: 10px 14px 12px; border-radius: 18px 18px 18px 4px; background: var(--teal-pale); color: var(--ink); line-height: 1.45; }
+.chat::before { content: ""; position: absolute; left: -6px; bottom: 0; width: 12px; height: 12px; background: var(--teal-pale); clip-path: polygon(100% 0, 100% 100%, 0 100%); }
+.chat-name { display: block; margin-bottom: 2px; color: var(--teal-ink); font-size: .82rem; font-weight: 700; }
 .welcome .btn { justify-self: start; margin-top: 6px; }
 
 /* round video message, transcript, attachments */
